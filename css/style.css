@@ -1,0 +1,42 @@
+/* Translated Bible Studies — Dark / Red theme inspired by bibelstudium.de */
+:root {
+  --bg: #161616;
+  --surface: #1e1e1e;
+  --text: #f5f5f5;
+  --muted: #aaaaaa;
+  --red: #c62828;
+  --orange: #e65100;
+  --font-size-root: 127.5%;
+  --font-family: "Tajawal", "Segoe UI", sans-serif;
+}
+
+html { font-size: var(--font-size-root); }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-family);
+  margin: 0;
+  line-height: 1.6;
+}
+
+header { background: var(--surface); border-bottom: 2px solid var(--red); padding: 1rem 2rem; }
+nav a { color: var(--text); text-decoration: none; margin-right: 1.2rem; }
+nav a:hover { color: var(--red); }
+
+h1, h2, h3 { font-family: "Tajawal", sans-serif; font-weight: 700; }
+
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; padding: 2rem; }
+.card {
+  background: var(--surface);
+  border: 1px solid #2a2a2a;
+  border-top: 4px solid var(--red);
+  padding: 1.2rem;
+  border-radius: 4px;
+}
+
+.card h3 { color: var(--orange); margin-top: 0; }
+.card small { color: var(--muted); }
+
+footer { background: var(--surface); border-top: 1px solid #2a2a2a; padding: 2rem; margin-top: 2rem; }
+.theme-picker button { background: var(--bg); border: 1px solid var(--red); color: var(--text); padding: 0.3rem 0.6rem; margin-right: 0.3rem; cursor: pointer; }
+.theme-picker button.active { background: var(--red); }

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translated Bible Studies</title>
+<link rel="stylesheet" href="../css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="#">مقالات جديدة</a>
+    <a href="#">اقتباسات</a>
+    <a href="#">كتب</a>
+  </nav>
+</header>
+<main>
+  <section style="padding:2rem;">
+    <h1>دراسات الكتاب المقدس المترجمة</h1>
+    <p>موقع مستقل مستوحى من bibelstudium.de</p>
+    <div class="card-grid">
+      <article class="card">
+        <h3>مقال تجريبي</h3>
+        <small>المؤلف • 2026-10-29</small>
+        <p>هذا نص تجريبي. سيتم ملؤه من ملفات .docx الموجودة في D:\Kommentare into arabic Uebersetzung.</p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>© 2026 Translated Bible Studies</p>
+  <div class="theme-picker">
+    <span>العرض</span>
+    <button onclick="setTheme('auto')" class="active">Auto</button>
+    <button onclick="setTheme('traditional')">A (Tajawal)</button>
+  </div>
+</footer>
+<script>
+function setTheme(t){
+  if(t==='traditional'){
+    document.documentElement.style.setProperty('--font-family', '"Tajawal", sans-serif');
+  }
+  // theme logic preserved
+}
+</script>
+</body>
+</html>
