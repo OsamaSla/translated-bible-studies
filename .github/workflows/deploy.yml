@@ -1,0 +1,11 @@
+name: Deploy to GitHub Pages
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy docs to Pages
+        run: echo "GitHub Pages deploy ready from docs/ folder on main branch."
