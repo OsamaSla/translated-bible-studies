@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>سفر الأمثال</title>
+<link rel="stylesheet" href="css/style.css?v=14">
+<link rel="stylesheet" href="css/ruler.css?v=14">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+<script>{(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();}</script>
+</head>
+<body class="inner-page">
+
+<header style="background:#fffdf5;border-bottom:1px solid #e0d8c0;">
+  <div class="header-bar" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 2rem;position:relative;">
+    <div class="site-title-wrap" style="line-height:1.3;">
+      <a href="index.html" style="font-size:1.35rem;font-weight:900;color:#5c4028;text-decoration:none;letter-spacing:0.5px;display:block;">دراسات الكتاب المقدس <span style="font-size:0.9rem;color:#8b6f47;">المترجمة</span></a>
+    </div>
+    <button class="hamburger" id="hamburger" type="button" aria-label="القائمة" aria-expanded="false">☰</button>
+    <nav id="main-nav" style="display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap;">
+      <button class="nav-close" id="nav-close" type="button" aria-label="إغلاق">✕</button>
+      <a href="index.html">مقالات جديدة</a>
+      <div class="dropdown">
+        <span class="dropdown-toggle" role="button" tabindex="0" aria-expanded="false">العهد القديم ▼</span>
+        <div class="dropdown-content"><div class="dropdown-grid"><strong>العهد القديم</strong>
+          <a href="#">التكوين</a><a href="#">الخروج</a><a href="#">اللاويين</a><a href="#">العدد</a>
+          <a href="#">التثنية</a><a href="#">يشوع</a><a href="#">القضاة</a><a href="#">راعوث</a>
+          <a href="#">1 صموئيل</a><a href="#">2 صموئيل</a><a href="#">1 ملوك</a><a href="#">2 ملوك</a>
+          <a href="#">1 أخبارالأيام</a><a href="#">2 أخبارالأيام</a><a href="#">عزرا</a><a href="#">نحميا</a>
+          <a href="#">أستير</a><a href="#">أيوب</a><a href="#">المزامير</a><a href="#">الأمثال</a>
+          <a href="#">الجامعة</a><a href="#">نشيد الأنشاد</a><a href="#">إشعياء</a><a href="#">إرميا</a>
+          <a href="#">مراثي إرمياء</a><a href="#">حزقيال</a><a href="#">دانيال</a><a href="#">هوشع</a>
+          <a href="#">يوئيل</a><a href="#">عاموس</a><a href="#">عوبديا</a><a href="#">يونان</a>
+          <a href="#">ميخا</a><a href="#">ناحوم</a><a href="#">حبقوق</a><a href="#">صفنيا</a>
+          <a href="#">حجي</a><a href="#">زكريا</a><a href="#">ملاخي</a>
+        </div></div>
+      </div>
+      <div class="dropdown">
+        <span class="dropdown-toggle" role="button" tabindex="0" aria-expanded="false">العهد الجديد ▼</span>
+        <div class="dropdown-content"><div class="dropdown-grid"><strong>العهد الجديد</strong>
+          <a href="#">متى</a><a href="#">مرقس</a><a href="#">لوقا</a><a href="#">يوحنا</a>
+          <a href="#">أعمال الرسل</a><a href="#">رومية</a><a href="#">1 كورنثوس</a><a href="#">2 كورنثوس</a>
+          <a href="#">غلاطية</a><a href="#">أفسس</a><a href="#">فيلبي</a><a href="#">كولوسي</a>
+          <a href="#">1 تسالونيكي</a><a href="#">2 تسالونيكي</a><a href="#">1 تيموثاوس</a><a href="#">2 تيموثاوس</a>
+          <a href="#">تيطس</a><a href="#">فليمون</a><a href="#">عبرانيين</a><a href="#">يعقوب</a>
+          <a href="#">1 بطرس</a><a href="#">2 بطرس</a><a href="#">1 يوحنا</a><a href="#">2 يوحنا</a>
+          <a href="#">3 يوحنا</a><a href="#">يهوذا</a><a href="#">رؤيا يوحنا</a>
+        </div></div>
+      </div>
+      <div class="dropdown">
+        <span class="dropdown-toggle" role="button" tabindex="0" aria-expanded="false">الفئات ▼</span>
+        <div class="dropdown-content"><div class="dropdown-grid"><strong>الفئات</strong>
+          <a href="#">شرح / دراسة</a><a href="#">نبوة</a><a href="#">اجتماع / كنيسة</a>
+          <a href="#">زواج / عائلة</a><a href="#">الله / يسوع المسيح</a><a href="#">الخدمة / التلمذة</a>
+          <a href="#">تشجيع وتعزية</a><a href="#">إنجيل</a><a href="#">حياة الإيمان</a>
+          <a href="#">مواضيع أخرى</a>
+        </div></div>
+      </div>
+      <a href="authors.html">المؤلفون</a>
+      <a href="#">الاشتراك</a>
+      <span onclick="toggleSearch()" style="cursor:pointer;font-size:1.2rem;color:#5c4028;" title="بحث">🔍</span>
+    </nav>
+  </div>
+  <div id="search-box" class="search-box" style="display:none;position:fixed;top:3.8rem;left:2.2rem;z-index:300;background:#2a1f1a;border:2px solid #bfa065;border-radius:10px;padding:1rem;width:340px;box-shadow:0 16px 50px rgba(0,0,0,0.65);text-align:center;">
+    <input type="text" id="search-input" placeholder="ابحث في الدراسات..." style="width:100%;padding:0.9rem 1.2rem;font-size:1.1rem;font-family:'Tajawal',sans-serif;background:#3d2b1e;border:1px solid #8b6f47;border-radius:8px;color:#fdf5d8;text-align:center;outline:none;">
+    <div id="search-results" style="margin-top:0.6rem;font-size:0.9rem;color:#fdf5d8;text-align:center;"></div>
+  </div>
+</header>
+
+
+<div class="hero" style="position:relative;height:460px;background:url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200&q=80') center/cover no-repeat;">
+  <div style="position:absolute;inset:0;background:rgba(60,35,10,0.55);"></div>
+  <div style="position:absolute;top:50%;right:50%;transform:translate(60%,-55%);z-index:2;text-align:center;">
+    <h1 style="font-family:'Tajawal',sans-serif;color:#f5e6b8;font-size:3.6rem;font-weight:900;text-shadow:0 6px 30px rgba(255,220,140,0.6),0 2px 6px rgba(0,0,0,0.7);letter-spacing:0.08em;margin:0;line-height:1.15;">دراسات الكتاب المترجمة</h1>
+  </div>
+  <a href="index.html" style="position:absolute;bottom:2rem;right:3rem;z-index:2;display:inline-block;background:#7a5228;color:#fdf5d8;padding:0.8rem 1.6rem;font-weight:900;font-size:1.1rem;border-radius:6px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,0.35);border:2px solid #bfa065;">أهلاً بكم!</a>
+</div>
+
+<main>
+
+<div class="article-head">
+  <span class="article-badge">مقال</span>
+  <h1 class="article-title"><a href="https://www.bibelkommentare.de/kommentare/159/betrachtung-ueber-das-buch-der-sprueche-synopsis" target="_blank" rel="noopener noreferrer">سفر الأمثال</a></h1>
+  <p class="article-status">📚 مجلد1 ⏳</p>
+  <div class="tts-bar" id="tts-bar">
+    <button type="button" class="tts-btn tts-btn-main" id="tts-play">🔊 اقرأ المقال</button>
+    <button type="button" class="tts-btn tts-btn-icon" id="tts-pause" disabled aria-label="إيقاف مؤقت">⏸</button>
+    <button type="button" class="tts-btn tts-btn-icon" id="tts-stop" disabled aria-label="إيقاف">⏹</button>
+  </div>
+</div>
+<article class="article-body">
+<p class="article-p">John Nelson Darby</p><p class="article-p">مقدمة</p><p class="article-p">يصف لنا سفر الأمثال تطبيق تلك الحكمة التي سبق وخلقت السماوات والأرض، على تفاصيل الحياة اليومية في عالم تملؤه الحيرة والشر. هذا التوجّه على الفور يوجّه نظرنا إلى عظمة النعمة التي لا تُحَد المنكشفة لعيوننا هنا. الله يتنازل بحكمته ليستخدمها في ظروف حياتنا العملية وليرينا بحسب كامل فطنته عواقب كل الطرق التي قد يسلك فيها الإنسان. لأن الأقوال المسجلة في هذا السفر كثيرًا ما تُعطى لتقدم ما هو كمعرفة وإرادة أكثر من كونها كأحكام. وهي لبركة عظيمة بأن يكون لدينا كتاب في متاهة هذا العالم، حيث خطوة واحدة خاطئة يمكنها أن تسحب وراءها عواقب مُرة، والذي يُري سبيل الذكاء والحياة ويفعل ذلك بالارتباط بحكمة آتية من عند الله.</p><p class="article-p">لننتبه لهذا من البداية، بأن سفر الأمثال يتعامل مع هذا العالم وبنفس الوقت مع عدالة الله، التي بحسبها سيحصد الإنسان ما قد زرعه. وهذا المبدأ دائمًا ساري المفعول، وقد تمنحنا نعمةٌ غير محدودة أمورًا موجودة في الطرف الآخر من هذا العالم وهي تفوقه بشكل لا حدود لها.</p><p class="article-p">سليمان كان ممتلئًا حكمة من فوق، ولكنها دخلت حيّز استخدامها في هذا العالم وتم تطبيقها عليه، أي تطبيق طريقة الله في النظر لكل الأمور من جهته، بحيث أنه استوعب يوميًا كل ما تطور فيه على حقيقته. فما نجده في سفرنا هو طرق الله، السبيل الإلهي لتصرف الإنسان، كما وإدراك ما قد يصدر من قلب الإنسان، والعواقب الناجمة عنه. كما وهو يمنح الخاضع للكلمة الوسيلة في يده ليتجنب سبيل إرادته الذاتية وقلبه الجاهل العاجز عن فهم أبعاد كمٍ كبيرٍ من المعاملات، التي يوحي له بها؛ وهذا لا يحدث من خلال رد الإنسان إلى كمال أخلاقي – لأن هذا ليس هو غاية الأمثال -، وإنما إلى تلك الحكمة والذكاء اللذان يؤهلانه بأن يتجنب بعض الأخطاء وأن يسلك مسلكًا أمام الله في خضوع معتاد لأفكاره. إن أحكام هذا السفر تقودنا إلى سعادة عملية في هذا العالم، في حفاظها على روابط أرضية في سلامتها من وجهة إلهية. إلا أن الذكاء البشري وحدة الفِكر ليس هما الأمران المُشار إليهما في هذا السفر؛ فهو يتكلم بالحري عن مخافة الرب<sup class="fn-ref" id="fnref-1-1"><a href="#fn-1">1</a></sup>، التي هي رأس (بداية) الحكمة.</p><p class="article-p">إن سفر الأمثال يحتوي على قسمين محددين في اختلافهما عن بعض. الإصحاحات العشرة الأولى تقدم المبادئ العامة الأساسية، بينما التي تليها، الأمثال التي هي بالتحديد تحتوي على أقوال تعليمية وفكرية منطقية، تُري السبيل الذي على الحكيم أن يسلك فيها. نهاية السفر يشكل عددًا من الأمثال جمّعها حزقيا.</p><p class="article-p">وإن انتقلنا الآن إلى التأمل بالجزء الأول، فعلى الفور سنجد كمبدأ أساسي في البداية مخافة الرب من جانب واحد، ومن الجانب الآخر حماقة الإرادة الذاتية، التي تحتقر الحكمة والإرشاد اللذان يسعيان للجمها. لأنه ما عدا معرفة الخير والشر، التي دومًا ما ستعمل مخافة الرب بالنظر إليها، هنالك ممارسة سيادة بحسب الترتيب الذي صنعه الله، الذي عليه أن يُلجم الإرادة (التي هي مصدر لكل تشويش لهذا الترتيب)، كما هو مثلاً سيادة الوالدين وما شابه ذلك. وبناءً عليه، على عكس الاستقلالية، يتم الإصرار عليها بكل عناية كأساس للسعادة والترتيب الأخلاقي في العالم ليس كما لو أن الله يعطينا في سفرنا ببساطة أحكامًا بحسب كمال سلطانه أو يكلمنا عن عواقب أفعال الإنسان. كلا، ففيه ترتيب هو عيّنه لروابط الناس نحو بعضهم وبين بعضهم البعض، بالأخص علاقة الأولاد بأهلهم. فبخضوع الأولاد لوالديهم يتم الاعتراف بالله في ترتيبه. &quot;أكرم أباك وأمك&quot; هي أول وصية بوعد (خروج 20: 12؛ أفسس 6: 1 - 3). هنالك صيغتان تظهر فيهما الخطية أو نشاط الإرادة البشرية: المظالم والفساد الأخلاقي. وهذا ما قد ظهر في فترة الطوفان العظيم. إننا نقرأ في تكوين 6: 11: &quot; وَفَسَدَتِ الأَرْضُ أَمَامَ اللهِ، وَامْتَلأَتِ الأَرْضُ ظُلْمًا.&quot; هكذا أيضًا إبليس هو كذاب وقاتل. وفي الإنسان حتى الشهوات الفاسدة تشكل مصادر للشر.</p><div class="chapter-break"><span>❖</span></div><h2 class="chapter-title"><a href="https://www.bibelkommentare.de/kommentare/k-1076/betrachtung-ueber-das-buch-der-sprueche-synopsis/kapitel-1-7" target="_blank" rel="noopener noreferrer">إصحاح 1 - 7</a></h2><p class="article-p">في الإصحاح 1 يُشار إلى الظلم بأنه الإساءة لتلك الالتزامات التي أوكلها لنا الله. إلا أن الحكمة تصرخ في الخارج وترفع صوتها عاليًا ليُسمَع صوتها وهي تخبر بدينونة محتقريها.</p><p class="article-p">إصحاح 2 يرينا نتيجة خضوع القلب لكلام الحكمة وعواقب طلبها الجاد: فيتعلم المرء فهم مخافة الرب ويجد معرفة الله بذاتها (عدد 5). كل مَن يجتهد في هذه الأمور يُحفَظ: فهو ليس فقط لن يكون نصيبه مع الشرير، وإنما كذلك سينجو من المرأة المغوية – من الفساد الأخلاقي. وفي النهاية يُخبّر بدينونة الأرض وبسلامة المستقيمين والأبرار.</p><p class="article-p">إصحاح 3. بحسب إقرار المبدأ المذكور أخيرًا يُري إصحاح 3، بأن ليس حدة الفكر وذكاء الإنسان هو الذي يمنح الحكمة، المذكور عنها هنا، كما وليس الرغبة النشطة للازدهار والسعادة، الآتي بطرق ملتوية، كلا، إنها فقط مخافة الرب والخضوع لكلمته الذي يسلمنا الخيط في يدنا، الذي بالتأكيد به سنجد لأنفسنا الدرب الذي يجتاز عبر ضلالات متعرجة في عالم شرير، القائم عليه الله في توجيهاته.</p><p class="article-p">الإصحاح الـ 4 قائم على ضرورة اغتنام الحكمة بأي ثمن؛ فهي السبيل لأجر مكفول. وبنفس الوقت هو يحذر من كل رابطة قد تقود إلى الطريق المخالف وإلى الفساد. وينتهي بالإشارة بأنه يجب حفظ كُلاً من القلب، الشفاه والقدمين.</p><p class="article-p">إصحاح 5 يعود بالتفصيل إلى فساد قلب الإنسان الذي يؤدي به إلى ترك امرأة شبابه لأجل امرأة أخرى. فهذا الطريق يُفسد الإنسان كله. ولكن قد يبدو الأمر في صورة مختلفة، فعينا الرب متجهة إلى طرق الإنسان (عدد 21).</p><p class="article-p">إصحاح 6 يقول لنا بأن الحكمة ليس هي ضمان لآخر. كما وهي ليست كسولة، ولا عنيفة ولا مخادعة. لكن المرأة الأجنبية، يجب الهروب منها كما من نار؛ فلا يوجد هنالك أي تكفير، ولا اكتفاء في الخيانة الزوجية.</p><p class="article-p">إصحاح 7. إن بيت المرأة الأجنبية هو الطريق المؤدي إلى القبر. فلجم الذات، والمقاومة الثابتة للإغراءات، والنظر إلى الرب والاستماع لكلام الحكماء – هي مبادئ الحياة المعروضة في هذا الإصحاح.</p><div class="chapter-break"><span>❖</span></div><h2 class="chapter-title"><a href="https://www.bibelkommentare.de/kommentare/k-1077/betrachtung-ueber-das-buch-der-sprueche-synopsis/kapitel-8" target="_blank" rel="noopener noreferrer">إصحاح 8</a></h2><p class="article-p">إن حكمة الله تعمل بنشاط. هي تصرخ بأعلى صوتها وتدعو الناس إليها. إنها ثلاث ميزات تميزها: النصح أو الفطنة، وهذا هو التقييم الصحيح للظروف بدلاً من اتباع الإرادة الذاتية؛ فبُغض الشر الذي هو برهان على مخافة الرب، والاشمئزاز من الكبرياء ورياء الإنسان. بالحكمة تحكم الملوك والرؤساء؛ فالقوة، المشورة، الفطنة والغنى الذي يدوم موجودة فيها. كما والرب بنفسه تعامل بالروابط الصحيحة بين كل الأمور ببعضها بحسب معرفته الكاملة، هذا معناه، هو صنعها بحسب كمال أفكاره. غير أن هذا يقودنا إلى ما هو أبعد من ذلك، لأن المسيح هو حكمة الله. إنه مركز كل تلك الروابط والعلاقات بحسب كمال الله؛ وهو بنفسه موضوع مسرة الله. حكمة الله الأبدية التي لا نهاية لها ظهرت وانكشفت فيه.</p><p class="article-p">ولكن هنالك روابط أخرى غيرها. إن كان المسيح هو موضوع مسرة الله الآب كمركز وملء كل حكمة، فالناس وأقسام الأرض المسكونة كانت مسرة الرب المسيح. فإن كان المسيح يُعتبر كمَن كشف في ذاته عن كل ميزة في حكمة ومشورات الله، فهكذا يُرى بارتباطه بالناس. إن الحياة التي كانت فيه، كانت نور الناس، وهكذا بالتالي المسيح هو موضوع مسرة الله الآب، ومن جديد وجد المسيح فرحه منذ القديم في الله الآب، ومسرته كانت بين الناس<sup class="fn-ref" id="fnref-2-1"><a href="#fn-2">2</a></sup> وعلى الأرض المسكونة بالناس. لهذا كان لا بد من ظهور حكمته هنا، وهنا كان لا بد وأن يظهر كمال طرق الله. وهنا لا بد وأن تكون الحكمة الإلهية لها القيادة في تصرف أحد كائناتها الخاضعة لإرشادها. وهذا هو ما نجده في المسيح الذي هو حكمة الله. فكل مَن سمع له وجد الحياة ونال الرضا من عند الرب.</p><p class="article-p">لننتبه هنا بأنه، مهما بلغت أهمية هذا الإعلان لطرق الله بارتباطها بالإنسان، إلا أننا هنا لا نجد المكانة الجديدة للإنسان في المسيح ولا مكانة الكنيسة. فهي سيتم دعوتها من الدهر الحاضر الشرير لتكون ليسوع في السماء. المسيح لا يمكنه بعد في الحاضر بأن يفرح ببني البشر إن اعتبرنا حالتهم الشريرة. لكن متى ما ملك الأرض يومًا ما، فإن هذا سيتحقق بأكمله؛ وبكلمات أخرى، المُلك الألفي آتٍ. في هذه الأثناء هو يأمر الناس بأن يسمعوا لصوته. إن المبدأ بأنه هنالك سبيل علينا اتباعه يعرفه مَن يصغي لكلام الحكمة، هو في غاية الأهمية لهذا العالم وله بُعده الغير عادي. هذا هو سبيل الله الذي يُعرَف به. وهناك سبيل واحد فقط. إن لم نسلك فيه فسنتحمل العواقب حتى وإن كنا نحب الرب فعلاً.</p><div class="chapter-break"><span>❖</span></div><h2 class="chapter-title"><a href="https://www.bibelkommentare.de/kommentare/k-1078/betrachtung-ueber-das-buch-der-sprueche-synopsis/kapitel-9" target="_blank" rel="noopener noreferrer">إصحاح 9</a></h2><p class="article-p">فعلاً وبالتالي نأتي إلى الإصحاح 9، إذ أن الحكمة قد فعلت أكثر من ذلك. هي كوّنت نظامًا، بنت لنفسها بيتًا، يصونه كمال ثبات أُجيد تنظيمه ومتجانس (سبعة أعمدة). وقد تزود باللحم والنبيذ؛ فالمائدة أُعدت، وبأوسع إعلان تدعو البسطاء ليأتوا ويشاركوا، في أنها كذلك ترسم لهم الطريق الصحيح لإيجاد الحياة. فالحكمة هنا تظهر في صورة امرأة؛ لكن إلى جانبها هنالك امرأة أخرى. لكن قبل أن يتكلم عنها الروح، يعلّمنا بأن تقويم المستهزئ هو إسراف لا طائل فيه؛ فكل ما سيكون منه هو كُره موبخه. إن الحكمة حكيمة بالأخص بالنظر إلى أعدائها. فالحكيم والصّدّيق يزهوان، أما بداية الحكمة وكل ازدهار فيها هي مخافة الرب. هذا هو مبدؤها الأساسي.</p><p class="article-p">غير أن الهزء ليس هو ميزة الشر الوحيدة. فهنالك أيضًا المرأة الأخرى &quot;امرأة السوء والجهل&quot;؛ ونشاطها ليس نشاط المحبة التي تطلب الأفضل لغيرها، هي التي لا تعرف الخير. إنها شهوانية وتجلس في الأماكن العالية في المدينة، عند باب بيتها لكي تحيد الذين يحفظون سبلهم مستقيمة عنها وتغوي الجهال في سبيل الغش والخداع والخطية. آهٍ، هم لا يعلمون بأن ضيوف تلك المرأة الشريرة هم ضحايا الموت! وإلى هنا التعاليم العامة التي تسلمنا إياها حكمة الله المحذرة.</p><div class="chapter-break"><span>❖</span></div><h2 class="chapter-title"><a href="https://www.bibelkommentare.de/kommentare/k-1079/betrachtung-ueber-das-buch-der-sprueche-synopsis/kapitel-10-31" target="_blank" rel="noopener noreferrer">إصحاح 10 - 31</a></h2><p class="article-p">في الإصحاحات 10 – 30 نحن نجد بشكل مفصّل تعاليمًا لمَن لهم آذان واعية لكي يتجنبوا المكايد التي قد يقع فيها البسطاء (الجهال السذج)؛ كما وترينا لكثير من الحالات السبيل الذي على المرء السير فيه، كما وعواقب صنيع الإنسان: باختصار ما تتميز به الحكمة بالتفصيل، ما يمكن تسميته ذكاء للإنسان، ولأولاد الله فطنة روحية. إلى جانب ذلك نجد نتائج عدالة الله في حكمه، مهما كانت الظواهر في تلك اللحظة. ومن الجيد بأن نضع في فكرنا بأنه في هذا السفر لا يدور لا حول الفداء ولا الكفارة؛ فهو يضع نصب أرجلنا مسلكًا يتطابق مع حكمة عدالة الله.</p><p class="article-p">الإصحاح الأخير يصف طابع ملك تنطبق عليه الحكمة وما يميّز امرأة نشيطة في عمل يديها داخل بيتها. إن الملك لا يسمح لنفسه بأي شيء يفسد تمييزه الأخلاقي كنتيجة لإطلاق عنان إشباع رغباته وبالتالي يجعله عاجزًا عن أن يعدل في حكمه. وفي المرأة نرى النشاط الدؤوب والمخلص الذي يملأ البيت بالخيرات، ويأتي بالكرامة لساكنيه ويعزل كل الهموم والأحزان التي تسبب بها الكسل. إن المعنى الرمزي لهذين الطابعين المتميزين هو واضح للعيان، بحيث أنه لا يحتاج لشرح آخر. إن مثال المرأة فيما يتعلق بروح المسألة فائدته كبيرة لمَن له نشاط داخل <a href="https://www.bibelkommentare.de/kommentare/k-1079/betrachtung-ueber-das-buch-der-sprueche-synopsis/kapitel-10-31" target="_blank" rel="noopener noreferrer">الكنيسة</a>.</p>
+</article>
+<section class="footnotes"><h3>الحواشي</h3><ol><li id="fn-1">هذا ما يترجمه لوثر وآخرون غيره؛ ففي الواقع مكتوب في النص &quot;يهوه&quot;. ولكني أود هنا بأن أترك الاسم &quot;رب&quot; بسبب استخدامه العام. في إسرائيل وفي طرق العدالة الإلهية اسم الله هو تقريبًا دائمًا يهوه. فقط في بعض الحالات القليلة مكتوب أدوناي = رب، في مفهوم هذه الكلمة بالذات. ولكن ما علينا أن ننتبه إليه هو أنه في الأمثال دومًا ما استُخدم اسم &quot;يهوه&quot;، لأنها تعلم بسيادة الذين هم في علاقة مذكورة مع الله. في &quot;الجامعة&quot; يختلف الحال، هناك لدينا &quot;الله&quot; على نقيض الإنسان الذي يختبر اختباراته الخاصة على الأرض. فاسم &quot;الله&quot; في مفهومه المطلق ذُكر مرة واحدة فقط في الأمثال (أمثال 25: 2)؛ ومرة في (أمثال 2: 17) حيث مكتوب &quot; إِلهِهَا&quot;. <a class="fn-back" href="#fnref-1-1">↩</a></li><li id="fn-2">هكذا صار إنسانًا، وشهادة الملائكة الذين لا يحسدون كانت كالآتي عند مولده: &quot;​«الْمَجْدُ للهِ فِي الأَعَالِي، وَعَلَى الأَرْضِ السَّلاَمُ، وَبِالنَّاسِ الْمَسَرَّةُ»&quot; فالإنسان لم يقبله، وبالتالي تطورت علاقة به، بالإنسان المُقام والممجد عند الله، المعبّر عنها بالكلمات &quot;أبي وأبيكم، إلهي وإلهكم&quot; كما وعلاقة الكنيسة به، برأسها. لكن هذا لا يغير أي شيء في أن مسرته كانت بجنس البشر. في الوقت الحاضر لم يكن سلام ولا يوجد سلام على الأرض، وإنما انشقاق، بلا سلام. لكن هذا الأمر سيتغير، ومن بعد المُلك الألفي سيكون مسكن الله مع الناس، حيث عندها ستتواجد كلا العلاقتين، تلك العلاقة الخاصة وبركة الناس العامة: الله سيكون في مسكنه (في أورشليم الجديدة) يسكن مع أناس الأرض الجديدة. (رؤيا 21: 1- 4). <a class="fn-back" href="#fnref-2-1">↩</a></li></ol></section>
+</main>
+
+<footer style="text-align:center;padding:2rem;background:#fffdf5;border-top:1px solid #e0d8c0;color:#5c4028;">
+  <p>© دراسات الكتاب المقدس المترجمة</p>
+</footer>
+
+
+<script>
+function toggleSearch(){
+  var box = document.getElementById('search-box');
+  var input = document.getElementById('search-input');
+  if(box.style.display === 'none'){ box.style.display = 'block'; input.focus(); }
+  else { box.style.display = 'none'; }
+}
+function closeDropdowns(){
+  document.querySelectorAll('.dropdown.active').forEach(function(d){
+    d.classList.remove('active');
+    var label = d.querySelector('.dropdown-toggle');
+    if(label) label.setAttribute('aria-expanded', 'false');
+  });
+}
+function filterAuthorArticles(q){
+  q = q.trim();
+  var items = document.querySelectorAll('main section li');
+  var shown = 0;
+  items.forEach(function(li){
+    var match = !q || li.textContent.indexOf(q) !== -1;
+    li.style.display = match ? '' : 'none';
+    if(match) shown++;
+  });
+  document.querySelectorAll('main section').forEach(function(sec){
+    var any = Array.prototype.some.call(sec.querySelectorAll('li'), function(li){
+      return li.style.display !== 'none';
+    });
+    sec.style.display = any ? '' : 'none';
+  });
+  var empty = document.getElementById('filter-empty');
+  if(empty) empty.style.display = shown ? 'none' : 'block';
+}
+function closeNav(){
+  document.body.classList.remove('nav-open');
+  var btn = document.getElementById('hamburger');
+  if(btn) btn.setAttribute('aria-expanded', 'false');
+}
+function toggleNav(){
+  document.body.classList.toggle('nav-open');
+  var btn = document.getElementById('hamburger');
+  if(btn) btn.setAttribute('aria-expanded', document.body.classList.contains('nav-open') ? 'true' : 'false');
+}
+document.addEventListener('click', function(e){
+  var hb = e.target.closest('#hamburger');
+  if(hb){ toggleNav(); return; }
+  if(e.target.closest('#nav-close')){ closeNav(); return; }
+  if(e.target.closest('#main-nav a')){ closeNav(); }
+  // close nav on outside click (mobile)
+  if(document.body.classList.contains('nav-open') && !e.target.closest('#main-nav') && !e.target.closest('#hamburger')){
+    closeNav();
+  }
+  var label = e.target.closest('.dropdown-toggle');
+  if(label){
+    var dropdown = label.parentElement;
+    var wasOpen = dropdown.classList.contains('active');
+    closeDropdowns();
+    if(!wasOpen){
+      dropdown.classList.add('active');
+      label.setAttribute('aria-expanded', 'true');
+    }
+    return;
+  }
+  // clicking inside an open panel but not on a link keeps it open
+  if(e.target.closest('.dropdown-content') && !e.target.closest('a')) return;
+  closeDropdowns();
+
+  var box = document.getElementById('search-box');
+  if(box && box.style.display === 'block' && !box.contains(e.target) && !e.target.closest('span[onclick="toggleSearch()"]')){
+    box.style.display = 'none';
+  }
+});
+document.addEventListener('keydown', function(e){
+  if((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('dropdown-toggle')){
+    e.preventDefault();
+    e.target.click();
+    return;
+  }
+  if(e.key === 'Escape'){
+    closeDropdowns();
+    closeNav();
+    var box = document.getElementById('search-box');
+    if(box) box.style.display = 'none';
+  }
+});
+
+/* ---- Read aloud (article pages only) ---- */
+(function(){
+  var playBtn = document.getElementById('tts-play');
+  if(!playBtn) return;
+  var bar = document.getElementById('tts-bar');
+  var pauseBtn = document.getElementById('tts-pause');
+  var stopBtn = document.getElementById('tts-stop');
+  var article = document.querySelector('.article-body');
+  if(!article || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined'){
+    if(bar) bar.style.display = 'none';
+    return;
+  }
+
+  var chunks = [];
+  var index = 0;
+  var playing = false;
+  var paused = false;
+  var currentEl = null;
+  var voice = null;
+  var token = 0;
+
+  function pickVoice(){
+    var voices = window.speechSynthesis.getVoices() || [];
+    var arabic = voices.filter(function(v){
+      return /^ar([-_]|$)/i.test(v.lang) || /arab/i.test(v.name);
+    });
+    if(!arabic.length) return;
+    voice = arabic.filter(function(v){ return /^ar[-_]SA/i.test(v.lang); })[0] || arabic[0];
+  }
+  pickVoice();
+  if('onvoiceschanged' in window.speechSynthesis){
+    window.speechSynthesis.onvoiceschanged = pickVoice;
+  }
+
+  function splitText(text){
+    var clean = (text || '').replace(/\s+/g, ' ').trim();
+    if(!clean) return [];
+    var parts = clean.match(/[^.!?؟…]+[.!?؟…]*/g) || [clean];
+    var out = [];
+    var buf = '';
+    parts.forEach(function(part){
+      part = part.trim();
+      if(!part) return;
+      if(buf && (buf + ' ' + part).length > 220){
+        out.push(buf);
+        buf = part;
+      } else {
+        buf = buf ? buf + ' ' + part : part;
+      }
+    });
+    if(buf) out.push(buf);
+    return out;
+  }
+
+  function buildChunks(){
+    chunks = [];
+    article.querySelectorAll('p, h2, h3, table td').forEach(function(el){
+      splitText(el.textContent).forEach(function(text){
+        chunks.push({ el: el, text: text });
+      });
+    });
+  }
+
+  function setActive(el){
+    if(currentEl === el) return;
+    if(currentEl) currentEl.classList.remove('tts-active');
+    currentEl = el;
+    if(!el) return;
+    el.classList.add('tts-active');
+    var rect = el.getBoundingClientRect();
+    if(rect.top < 100 || rect.bottom > window.innerHeight - 40){
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  function updateButtons(){
+    playBtn.disabled = playing;
+    pauseBtn.disabled = !playing;
+    stopBtn.disabled = !playing && !paused;
+    playBtn.textContent = playing ? '🔊 يُقرأ الآن' : '🔊 اقرأ المقال';
+    // icon-only buttons: keep just the symbol (textContent unchanged for icons)
+    pauseBtn.textContent = paused ? '▶' : '⏸';
+    // stop button stays ⏹
+  }
+
+  function speakCurrent(myToken){
+    if(myToken !== token || !playing) return;
+    if(index >= chunks.length){ finish(); return; }
+    var chunk = chunks[index];
+    setActive(chunk.el);
+    // Replace Western digits with Arabic-Indic so browsers don't switch to English
+    var arabicText = chunk.text.replace(/[0-9]/g, function(w){ return '٠١٢٣٤٥٦٧٨٩'[parseInt(w)]; });
+    var utter = new SpeechSynthesisUtterance(arabicText);
+    utter.lang = 'ar-SA';
+    if(voice) utter.voice = voice;
+    utter.rate = 0.95;
+    utter.pitch = 1;
+    utter.onend = function(){
+      if(myToken !== token || !playing) return;
+      index++;
+      setTimeout(function(){ speakCurrent(myToken); }, 60);
+    };
+    utter.onerror = function(ev){
+      if(myToken !== token || !playing) return;
+      if(ev && (ev.error === 'interrupted' || ev.error === 'canceled')) return;
+      index++;
+      setTimeout(function(){ speakCurrent(myToken); }, 60);
+    };
+    window.speechSynthesis.speak(utter);
+  }
+
+  function start(){
+    token++;
+    window.speechSynthesis.cancel();
+    buildChunks();
+    if(!chunks.length) return;
+    index = 0;
+    paused = false;
+    playing = true;
+    setActive(null);
+    updateButtons();
+    speakCurrent(token);
+  }
+
+  function togglePause(){
+    if(!playing) return;
+    if(paused){
+      window.speechSynthesis.resume();
+      paused = false;
+    } else {
+      window.speechSynthesis.pause();
+      paused = true;
+    }
+    updateButtons();
+  }
+
+  function finish(){
+    playing = false;
+    paused = false;
+    index = 0;
+    setActive(null);
+    updateButtons();
+  }
+
+  function stop(){
+    token++;
+    playing = false;
+    paused = false;
+    window.speechSynthesis.cancel();
+    finish();
+  }
+
+  playBtn.addEventListener('click', start);
+  pauseBtn.addEventListener('click', togglePause);
+  stopBtn.addEventListener('click', stop);
+  window.addEventListener('pagehide', function(){ window.speechSynthesis.cancel(); });
+  updateButtons();
+})();
+</script>
+
+<script src="js/ruler.js?v=14"></script>
+</body></html>

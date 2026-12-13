@@ -1,0 +1,7 @@
+# Firebase deploy cache
+.firebase/
+firebase-debug.log
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>فرحنا في السماء</title>
+<link rel="stylesheet" href="css/style.css?v=14">
+<link rel="stylesheet" href="css/ruler.css?v=14">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+<script>{(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();}</script>
+</head>
+<body class="inner-page">
+
+<header style="background:#fffdf5;border-bottom:1px solid #e0d8c0;">
+  <div class="header-bar" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 2rem;position:relative;">
+    <div class="site-title-wrap" style="line-height:1.3;">
+      <a href="index.html" style="font-size:1.35rem;font-weight:900;color:#5c4028;text-decoration:none;letter-spacing:0.5px;display:block;">دراسات الكتاب المقدس <span style="font-size:0.9rem;color:#8b6f47;">المترجمة</span></a>
+    </div>
+    <button class="hamburger" id="hamburger" type="button" aria-label="القائمة" aria-expanded="false">☰</button>
+    <nav id="main-nav" style="display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap;">
+      <button class="nav-close" id="nav-close" type="button" aria-label="إغلاق">✕</button>
+      <a href="index.html">مقالات جديدة</a>
+      <div class="dropdown">
+        <span class="dropdown-toggle" role="button" tabindex="0" aria-expanded="false">العهد القديم ▼</span>
+        <div class="dropdown-content"><div class="dropdown-grid"><strong>العهد القديم</strong>
+          <a href="#">التكوين</a><a href="#">الخروج</a><a href="#">اللاويين</a><a href="#">العدد</a>
+          <a href="#">التثنية</a><a href="#">يشوع</a><a href="#">القضاة</a><a href="#">راعوث</a>
+          <a href="#">1 صموئيل</a><a href="#">2 صموئيل</a><a href="#">1 ملوك</a><a href="#">2 ملوك</a>
+          <a href="#">1 أخبارالأيام</a><a href="#">2 أخبارالأيام</a><a href="#">عزرا</a><a href="#">نحميا</a>
+          <a href="#">أستير</a><a href="#">أيوب</a><a href="#">المزامير</a><a href="#">الأمثال</a>
+          <a href="#">الجامعة</a><a href="#">نشيد الأنشاد</a><a href="#">إشعياء</a><a href="#">إرميا</a>
+          <a href="#">مراثي إرمياء</a><a href="#">حزقيال</a><a href="#">دانيال</a><a href="#">هوشع</a>
+          <a href="#">يوئيل</a><a href="#">عاموس</a><a href="#">عوبديا</a><a href="#">يونان</a>
+          <a href="#">ميخا</a><a href="#">ناحوم</a><a href="#">حبقوق</a><a href="#">صفنيا</a>
+          <a href="#">حجي</a><a href="#">زكريا</a><a href="#">ملاخي</a>
+        </div></div>
+      </div>
+      <div class="dropdown">
+        <span class="dropdown-toggle" role="button" tabindex="0" aria-expanded="false">العهد الجديد ▼</span>
+        <div class="dropdown-content"><div class="dropdown-grid"><strong>العهد الجديد</strong>
+          <a href="#">متى</a><a href="#">مرقس</a><a href="#">لوقا</a><a href="#">يوحنا</a>
+          <a href="#">أعمال الرسل</a><a href="#">رومية</a><a href="#">1 كورنثوس</a><a href="#">2 كورنثوس</a>
+          <a href="#">غلاطية</a><a href="#">أفسس</a><a href="#">فيلبي</a><a href="#">كولوسي</a>
+          <a href="#">1 تسالونيكي</a><a href="#">2 تسالونيكي</a><a href="#">1 تيموثاوس</a><a href="#">2 تيموثاوس</a>
+          <a href="#">تيطس</a><a href="#">فليمون</a><a href="#">عبرانيين</a><a href="#">يعقوب</a>
+          <a href="#">1 بطرس</a><a href="#">2 بطرس</a><a href="#">1 يوحنا</a><a href="#">2 يوحنا</a>
+          <a href="#">3 يوحنا</a><a href="#">يهوذا</a><a href="#">رؤيا يوحنا</a>
+        </div></div>
+      </div>
+      <div class="dropdown">
+        <span class="dropdown-toggle" role="button" tabindex="0" aria-expanded="false">الفئات ▼</span>
+        <div class="dropdown-content"><div class="dropdown-grid"><strong>الفئات</strong>
+          <a href="#">شرح / دراسة</a><a href="#">نبوة</a><a href="#">اجتماع / كنيسة</a>
+          <a href="#">زواج / عائلة</a><a href="#">الله / يسوع المسيح</a><a href="#">الخدمة / التلمذة</a>
+          <a href="#">تشجيع وتعزية</a><a href="#">إنجيل</a><a href="#">حياة الإيمان</a>
+          <a href="#">مواضيع أخرى</a>
+        </div></div>
+      </div>
+      <a href="authors.html">المؤلفون</a>
+      <a href="#">الاشتراك</a>
+      <span onclick="toggleSearch()" style="cursor:pointer;font-size:1.2rem;color:#5c4028;" title="بحث">🔍</span>
+    </nav>
+  </div>
+  <div id="search-box" class="search-box" style="display:none;position:fixed;top:3.8rem;left:2.2rem;z-index:300;background:#2a1f1a;border:2px solid #bfa065;border-radius:10px;padding:1rem;width:340px;box-shadow:0 16px 50px rgba(0,0,0,0.65);text-align:center;">
+    <input type="text" id="search-input" placeholder="ابحث في الدراسات..." style="width:100%;padding:0.9rem 1.2rem;font-size:1.1rem;font-family:'Tajawal',sans-serif;background:#3d2b1e;border:1px solid #8b6f47;border-radius:8px;color:#fdf5d8;text-align:center;outline:none;">
+    <div id="search-results" style="margin-top:0.6rem;font-size:0.9rem;color:#fdf5d8;text-align:center;"></div>
+  </div>
+</header>
+
+
+<div class="hero" style="position:relative;height:460px;background:url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200&q=80') center/cover no-repeat;">
+  <div style="position:absolute;inset:0;background:rgba(60,35,10,0.55);"></div>
+  <div style="position:absolute;top:50%;right:50%;transform:translate(60%,-55%);z-index:2;text-align:center;">
+    <h1 style="font-family:'Tajawal',sans-serif;color:#f5e6b8;font-size:3.6rem;font-weight:900;text-shadow:0 6px 30px rgba(255,220,140,0.6),0 2px 6px rgba(0,0,0,0.7);letter-spacing:0.08em;margin:0;line-height:1.15;">دراسات الكتاب المترجمة</h1>
+  </div>
+  <a href="index.html" style="position:absolute;bottom:2rem;right:3rem;z-index:2;display:inline-block;background:#7a5228;color:#fdf5d8;padding:0.8rem 1.6rem;font-weight:900;font-size:1.1rem;border-radius:6px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,0.35);border:2px solid #bfa065;">أهلاً بكم!</a>
+</div>
+
+<main>
+
+<div class="article-head">
+  <span class="article-badge">مقال</span>
+  <h1 class="article-title"><a href="https://www.bibelkommentare.de/kommentare/k-5420/botschafter-des-heils-in-christo-1880/unsere-freude-im-himmel" target="_blank" rel="noopener noreferrer">فرحنا في السماء</a></h1>
+  <p class="article-status">✓ تم الترجمة</p>
+  <div class="tts-bar" id="tts-bar">
+    <button type="button" class="tts-btn tts-btn-main" id="tts-play">🔊 اقرأ المقال</button>
+    <button type="button" class="tts-btn tts-btn-icon" id="tts-pause" disabled aria-label="إيقاف مؤقت">⏸</button>
+    <button type="button" class="tts-btn tts-btn-icon" id="tts-stop" disabled aria-label="إيقاف">⏹</button>
+  </div>
+</div>
+<article class="article-body">
+<p class="article-p">John Nelson Darby</p><p class="article-p">لنتأمل في هذا المقطع الكتابي بخصوص النور الذي يهبنا إياه عن الفرح الذي هو نصيبنا في السماء. إن الشهادة في 2. بطرس 1: 16 تصرّح لنا بأن نقول أن المشهد الذي أمامنا هنا يعرض لنا &quot;سلطان ومجيء ربنا يسوع المسيح&quot; موضوع انتظارنا. إن نفوسنا لن تكون أبدًا في حالة جيدة إن لم ننتظر ابن الله من السماء (1. تسالونيكي 1). الكنيسة لن تنقاد في آمالها بكلمة الله وروحه إن لم تنتظر يسوع كمخلص لها من السماء (فيلبي 3). إن المقطع الذي نتأمل فيه هنا هو هام لنا في هذا الصدد لأنه يُعلن لنا بصورة خاصة ما سوف يكون نصيبنا عند مجيء يسوع. هذا الموضع يحتوي على الكثير من الأمور الأخرى، كما هو على سبيل المثال العلاقات المتبادلة بين القديسين الأرضيين والسماويين في الملكوت، ومن الممكن أن يكون غنيًا بالتعليم إن تأملنا فيها؛ لكن ما أقصده الآن هو أن أتأمل النور الذي يُعطيه لنا التجلي على الجبل عن جوهر الفرح الذي سيكون من نصيبنا عند مجيء ربنا يسوع المسيح ومن خلاله. مواضع أخرى في الكتاب كما والمواعيد المعطاة للغالبين في الإصحاحين 2 و 3 من سفر الرؤيا، ووصف المدينة السماوي في إصحاح 21 و 22 من ذات السفر تعطينا نورًا عن ذلك الموضوع؛ لكن دعونا الآن نتأمل الأحداث التي جرت على الجبل المقدس.</p><p class="article-p">&quot;وَبَعْدَ هذَا الْكَلاَمِ بِنَحْوِ ثَمَانِيَةِ أَيَّامٍ، أَخَذَ بُطْرُسَ وَيُوحَنَّا وَيَعْقُوبَ وَصَعِدَ إِلَى جَبَل لِيُصَلِّيَ.  29 وَفِيمَا هُوَ يُصَلِّي صَارَتْ هَيْئَةُ وَجْهِهِ مُتَغَيِّرَةً، وَلِبَاسُهُ مُبْيَضًّا لاَمِعًا.&quot; هذا التغيُّر حدث حينما عبّر يسوع عن اعتماده – &quot; وَفِيمَا هُوَ يُصَلِّي&quot; فأول شيء نراه هنا هو تغيُّر كما سيحدث مع القديسين الأحياء عند مجيء يسوع.</p><p class="article-p">&quot; وَإِذَا رَجُلاَنِ يَتَكَلَّمَانِ مَعَهُ، وَهُمَا مُوسَى وَإِيلِيَّا،&quot; لقد كانا معه: - ونحن سيكون لنا ذات الفرح؛ فإننا سنكون مع يسوع. من بعدما أن أُعطي الأمر في الإصحاح الـ4 من الرسالة الأولى إلى أهل تسالونيكي، الذي ستحدث فيه قيامة الأموات في المسيح وتغيير القديسين الأحياء، ومن بعدما أن نكون قد اختبرنا بأننا سنُخطَف جميعًا إلى السحاب لملاقاة الرب في الهواء، فكل ما أضافه الرسول بخصوص ما يلي ذلك متضمن في الكلمات: &quot; وَهكَذَا نَكُونُ كُلَّ حِينٍ مَعَ الرَّبِّ.&quot;</p><p class="article-p">في الموضع الذي أمامنا ليس مجرد ما كُتب هو أن الرجلان كانا مع المسيح، وإنما أيضًا وقفا معه في علاقة حميمه به: &quot; رَجُلاَنِ يَتَكَلَّمَانِ مَعَهُ&quot; إنه ليس مكتوب بأنه كلمهما، على الرغم من أنه من المؤكد كان هكذا الأمر؛ غير أنه كان من الممكن أن يكلمهما وأن لا يكونا قريبين منه إلى هذا الحد. لكن عندما نقرأ بأنهما يتكلمان معه، فسنتصور بذلك عِشرة وثيقة لا يحدها حد. بطرس ورفاقه عرفوا ما هو أن يكونوا في علاقة كهذه مع يسوع في وضعهم الدنيوي؛ فيا لفرحهم عندما حصلوا على البرهان بأنهم سيفرحون أيضًا في مجد علاقة كهذه معه!</p><p class="article-p">ويضيف لوقا: &quot;وَظَهَرَا فِي الْمَجْدِ&quot;. وهذا يتعلق بما رأيناه آنفًا. نقرأ في البداية أنهما كانا معه، ثم ظهرا في المجد. إنهم يشتركون في نفس المجد الذي ظهر فيه. والأمر كذلك بالنسبة لنا: &quot; مَتَى أُظْهِرَ الْمَسِيحُ حَيَاتُنَا، فَحِينَئِذٍ تُظْهَرُونَ أَنْتُمْ أَيْضًا مَعَهُ فِي الْمَجْدِ.&quot;. &quot; ​وَأَنَا قَدْ أَعْطَيْتُهُمُ الْمَجْدَ الَّذِي أَعْطَيْتَنِي، لِيَكُونُوا وَاحِدًا كَمَا أَنَّنَا نَحْنُ وَاحِدٌ.  ​23​ ​أَنَا فِيهِمْ وَأَنْتَ فِيَّ لِيَكُونُوا مُكَمَّلِينَ إِلَى وَاحِدٍ، وَلِيَعْلَمَ الْعَالَمُ أَنَّكَ أَرْسَلْتَنِي، وَأَحْبَبْتَهُمْ كَمَا أَحْبَبْتَنِي.»&quot;.</p><p class="article-p">ولكن هناك ظرف خاص آخر. نحن لا نسمع فقط أنهم كانوا معه، وأنهم تكلموا معه، وأنهم ظهروا معه في المجد، ولكننا أيضًا نتمتع بامتياز معرفة موضوع حديثهم. &quot;كانا يتحدثان عن موته الذي كان عليه أن يتممه في أورشليم.&quot; كان الصليب موضوع حديثهما في المجد، وكذلك عن آلام المسيح التي كان عليه أن يتحملها في أورشليم. ومن المؤكد أنه سيكون فرحنا، إلى الأبد، عندما نكون مع المسيح في المجد، لننشغل بهذا الموضوع – موته، الذي تم في أورشليم.</p><p class="article-p">ونقرأ أيضًا أن بطرس والذين معه كانوا مثقلين بالنوم. ونحن نرى هنا ما هو الجسد أمام مجد الله. لقد كان بطرس مخطئًا جدًا؛ &quot;لم يكن يعرف ما الذي كان يتحدث عنه&quot;؛ لكنني لا أتطرق إلى هذه النقطة.</p><p class="article-p">&quot; كَانَتْ سَحَابَةٌ فَظَلَّلَتْهُمْ. فَخَافُوا عِنْدَمَا دَخَلُوا فِي السَّحَابَةِ.  ​35​ ​وَصَارَ صَوْتٌ مِنَ السَّحَابَةِ قَائِلاً:«هذَا هُوَ ابْنِي الْحَبِيبُ. لَهُ اسْمَعُوا».&quot; يخبرنا بطرس أن هذا الصوت جاء من المجد البهي. &quot;لأنه أخذ من الله الآب كرامة ومجداً، إذ جاء إليه صوت من المجد العظيم: هذا هو ابني الحبيب الذي به سررت&quot;. وكان بطرس والآخرون قد دخلوا السحابة. أمامنا أيضًا هذه الحقيقة الرائعة، وهي أن القديسين لهم امتياز أن يكون لهم مكانهم في المجد الذي منه يأتي الصوت، وهناك، في ذلك المجد، يشتركون في مسرة الآب بابنه الحبيب. نحن مدعوون ليس فقط إلى شركة يسوع المسيح، ابن الله، بل أيضًا إلى شركة مع الآب؛ فالله الآب يسمح لنا أن نشارك في الراحة التي وجدها في ابنه الحبيب.</p><p class="article-p">&quot; وَلَمَّا كَانَ الصَّوْتُ وُجِدَ يَسُوعُ وَحْدَهُ.&quot; اختفى الظهور تمامًا، السحابة، الصوت، المجد، موسى وإيليا؛ لكن يسوع بقي، وكان على التلاميذ أن يواصلوا رحلتهم مع يسوع، ويعرفوه الآن في ضوء هذه الأحداث المجيدة التي رأوها بأعينهم. وهذا ما تخدمنا به هذه الإدراكات الحية للأمور الروحية التي نستمتع بها أحيانًا. لا يعني ذلك أنه يمكننا دائمًا الاستمتاع بنفس الشيء مع استبعاد جميع الأشياء الأخرى؛ ولكن بعد مرور بعض الوقت، مثل الظهور على الجبل المقدس، يتركوننا وحدنا مع يسوع لنكمل طريق سياحتنا معه بالروح، في نور وقوة هذه المعرفة العميقة لذاته وللشركة. من فرح الآب به، وأكثر من ذلك، انتظار اللحظة التي سيأتي فيها مرة أخرى وسيتحقق كل هذا إلى حد أكبر بكثير مما يمكن أن تتخيله قلوبنا.</p>
+</article>
+
+</main>
+
+<footer style="text-align:center;padding:2rem;background:#fffdf5;border-top:1px solid #e0d8c0;color:#5c4028;">
+  <p>© دراسات الكتاب المقدس المترجمة</p>
+</footer>
+
+
+<script>
+function toggleSearch(){
+  var box = document.getElementById('search-box');
+  var input = document.getElementById('search-input');
+  if(box.style.display === 'none'){ box.style.display = 'block'; input.focus(); }
+  else { box.style.display = 'none'; }
+}
+function closeDropdowns(){
+  document.querySelectorAll('.dropdown.active').forEach(function(d){
+    d.classList.remove('active');
+    var label = d.querySelector('.dropdown-toggle');
+    if(label) label.setAttribute('aria-expanded', 'false');
+  });
+}
+function filterAuthorArticles(q){
+  q = q.trim();
+  var items = document.querySelectorAll('main section li');
+  var shown = 0;
+  items.forEach(function(li){
+    var match = !q || li.textContent.indexOf(q) !== -1;
+    li.style.display = match ? '' : 'none';
+    if(match) shown++;
+  });
+  document.querySelectorAll('main section').forEach(function(sec){
+    var any = Array.prototype.some.call(sec.querySelectorAll('li'), function(li){
+      return li.style.display !== 'none';
+    });
+    sec.style.display = any ? '' : 'none';
+  });
+  var empty = document.getElementById('filter-empty');
+  if(empty) empty.style.display = shown ? 'none' : 'block';
+}
+function closeNav(){
+  document.body.classList.remove('nav-open');
+  var btn = document.getElementById('hamburger');
+  if(btn) btn.setAttribute('aria-expanded', 'false');
+}
+function toggleNav(){
+  document.body.classList.toggle('nav-open');
+  var btn = document.getElementById('hamburger');
+  if(btn) btn.setAttribute('aria-expanded', document.body.classList.contains('nav-open') ? 'true' : 'false');
+}
+document.addEventListener('click', function(e){
+  var hb = e.target.closest('#hamburger');
+  if(hb){ toggleNav(); return; }
+  if(e.target.closest('#nav-close')){ closeNav(); return; }
+  if(e.target.closest('#main-nav a')){ closeNav(); }
+  // close nav on outside click (mobile)
+  if(document.body.classList.contains('nav-open') && !e.target.closest('#main-nav') && !e.target.closest('#hamburger')){
+    closeNav();
+  }
+  var label = e.target.closest('.dropdown-toggle');
+  if(label){
+    var dropdown = label.parentElement;
+    var wasOpen = dropdown.classList.contains('active');
+    closeDropdowns();
+    if(!wasOpen){
+      dropdown.classList.add('active');
+      label.setAttribute('aria-expanded', 'true');
+    }
+    return;
+  }
+  // clicking inside an open panel but not on a link keeps it open
+  if(e.target.closest('.dropdown-content') && !e.target.closest('a')) return;
+  closeDropdowns();
+
+  var box = document.getElementById('search-box');
+  if(box && box.style.display === 'block' && !box.contains(e.target) && !e.target.closest('span[onclick="toggleSearch()"]')){
+    box.style.display = 'none';
+  }
+});
+document.addEventListener('keydown', function(e){
+  if((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('dropdown-toggle')){
+    e.preventDefault();
+    e.target.click();
+    return;
+  }
+  if(e.key === 'Escape'){
+    closeDropdowns();
+    closeNav();
+    var box = document.getElementById('search-box');
+    if(box) box.style.display = 'none';
+  }
+});
+
+/* ---- Read aloud (article pages only) ---- */
+(function(){
+  var playBtn = document.getElementById('tts-play');
+  if(!playBtn) return;
+  var bar = document.getElementById('tts-bar');
+  var pauseBtn = document.getElementById('tts-pause');
+  var stopBtn = document.getElementById('tts-stop');
+  var article = document.querySelector('.article-body');
+  if(!article || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined'){
+    if(bar) bar.style.display = 'none';
+    return;
+  }
+
+  var chunks = [];
+  var index = 0;
+  var playing = false;
+  var paused = false;
+  var currentEl = null;
+  var voice = null;
+  var token = 0;
+
+  function pickVoice(){
+    var voices = window.speechSynthesis.getVoices() || [];
+    var arabic = voices.filter(function(v){
+      return /^ar([-_]|$)/i.test(v.lang) || /arab/i.test(v.name);
+    });
+    if(!arabic.length) return;
+    voice = arabic.filter(function(v){ return /^ar[-_]SA/i.test(v.lang); })[0] || arabic[0];
+  }
+  pickVoice();
+  if('onvoiceschanged' in window.speechSynthesis){
+    window.speechSynthesis.onvoiceschanged = pickVoice;
+  }
+
+  function splitText(text){
+    var clean = (text || '').replace(/\s+/g, ' ').trim();
+    if(!clean) return [];
+    var parts = clean.match(/[^.!?؟…]+[.!?؟…]*/g) || [clean];
+    var out = [];
+    var buf = '';
+    parts.forEach(function(part){
+      part = part.trim();
+      if(!part) return;
+      if(buf && (buf + ' ' + part).length > 220){
+        out.push(buf);
+        buf = part;
+      } else {
+        buf = buf ? buf + ' ' + part : part;
+      }
+    });
+    if(buf) out.push(buf);
+    return out;
+  }
+
+  function buildChunks(){
+    chunks = [];
+    article.querySelectorAll('p, h2, h3, table td').forEach(function(el){
+      splitText(el.textContent).forEach(function(text){
+        chunks.push({ el: el, text: text });
+      });
+    });
+  }
+
+  function setActive(el){
+    if(currentEl === el) return;
+    if(currentEl) currentEl.classList.remove('tts-active');
+    currentEl = el;
+    if(!el) return;
+    el.classList.add('tts-active');
+    var rect = el.getBoundingClientRect();
+    if(rect.top < 100 || rect.bottom > window.innerHeight - 40){
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  function updateButtons(){
+    playBtn.disabled = playing;
+    pauseBtn.disabled = !playing;
+    stopBtn.disabled = !playing && !paused;
+    playBtn.textContent = playing ? '🔊 يُقرأ الآن' : '🔊 اقرأ المقال';
+    // icon-only buttons: keep just the symbol (textContent unchanged for icons)
+    pauseBtn.textContent = paused ? '▶' : '⏸';
+    // stop button stays ⏹
+  }
+
+  function speakCurrent(myToken){
+    if(myToken !== token || !playing) return;
+    if(index >= chunks.length){ finish(); return; }
+    var chunk = chunks[index];
+    setActive(chunk.el);
+    // Replace Western digits with Arabic-Indic so browsers don't switch to English
+    var arabicText = chunk.text.replace(/[0-9]/g, function(w){ return '٠١٢٣٤٥٦٧٨٩'[parseInt(w)]; });
+    var utter = new SpeechSynthesisUtterance(arabicText);
+    utter.lang = 'ar-SA';
+    if(voice) utter.voice = voice;
+    utter.rate = 0.95;
+    utter.pitch = 1;
+    utter.onend = function(){
+      if(myToken !== token || !playing) return;
+      index++;
+      setTimeout(function(){ speakCurrent(myToken); }, 60);
+    };
+    utter.onerror = function(ev){
+      if(myToken !== token || !playing) return;
+      if(ev && (ev.error === 'interrupted' || ev.error === 'canceled')) return;
+      index++;
+      setTimeout(function(){ speakCurrent(myToken); }, 60);
+    };
+    window.speechSynthesis.speak(utter);
+  }
+
+  function start(){
+    token++;
+    window.speechSynthesis.cancel();
+    buildChunks();
+    if(!chunks.length) return;
+    index = 0;
+    paused = false;
+    playing = true;
+    setActive(null);
+    updateButtons();
+    speakCurrent(token);
+  }
+
+  function togglePause(){
+    if(!playing) return;
+    if(paused){
+      window.speechSynthesis.resume();
+      paused = false;
+    } else {
+      window.speechSynthesis.pause();
+      paused = true;
+    }
+    updateButtons();
+  }
+
+  function finish(){
+    playing = false;
+    paused = false;
+    index = 0;
+    setActive(null);
+    updateButtons();
+  }
+
+  function stop(){
+    token++;
+    playing = false;
+    paused = false;
+    window.speechSynthesis.cancel();
+    finish();
+  }
+
+  playBtn.addEventListener('click', start);
+  pauseBtn.addEventListener('click', togglePause);
+  stopBtn.addEventListener('click', stop);
+  window.addEventListener('pagehide', function(){ window.speechSynthesis.cancel(); });
+  updateButtons();
+})();
+</script>
+
+<script src="js/ruler.js?v=14"></script>
+</body></html>
